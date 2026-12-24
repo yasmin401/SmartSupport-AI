@@ -8,3 +8,6 @@ from langgraph.graph import add_messages
 class AgentState(TypedDict):
 
     messages: Annotated[list[AnyMessage], add_messages]
+
+    # Trusted customer identity supplied by the application
+    customer_id: int

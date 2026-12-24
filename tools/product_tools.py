@@ -118,4 +118,4 @@ Quantity: {product.stock}
 
 
 # Tools available to the Agent
-available_tools = [search_products]
+# available_tools = [search_products]

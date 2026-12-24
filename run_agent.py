@@ -3,6 +3,9 @@ from langchain_core.messages import HumanMessage
 from agents.graph import graph
 
 
+# Local development identity only
+DEMO_CUSTOMER_ID = 5  # Replace with the ID from Supabase
+
 def extract_text(content):
 
     if isinstance(content, str):
@@ -48,7 +51,8 @@ def main():
 
         # Run Graph
         result = graph.invoke({
-            "messages": messages
+            "messages": messages,
+            "customer_id": DEMO_CUSTOMER_ID
         })
 
         # Display Tool Execution

@@ -3,7 +3,7 @@ from langgraph.prebuilt import ToolNode, tools_condition
 
 from agents.state import AgentState
 from agents.nodes import chatbot_node
-from tools.product_tools import available_tools
+from tools.registry import available_tools
 
 
 # Create Graph Builder
