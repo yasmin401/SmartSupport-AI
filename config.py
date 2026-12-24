@@ -14,6 +14,9 @@ GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
 # LLM Configuration
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-helium")
 
+# Database
+DATABASE_URL = os.getenv("DATABASE_URL")
+
 # Validate API Key
 if not GOOGLE_API_KEY:
     raise ValueError(
